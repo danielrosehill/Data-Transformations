@@ -1,0 +1,246 @@
+{
+ "source": "github.com/danielrosehill/Data-Utilities-System-Prompts (archived), merged 2026-11-29",
+ "count": 30,
+ "prompts": [
+  {
+   "slug": "csv-sample-row-document",
+   "name": "CSV Sample Row Document",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/csv-sample-row-document.md",
+   "summary": "Render one randomly chosen CSV row as a markdown document, headers as level-2 headings."
+  },
+  {
+   "slug": "cluster-entities",
+   "name": "Entity Clustering",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/cluster-entities.md",
+   "summary": "Group the entities in a dataset or list into meaningful clusters, with the reasoning for each group."
+  },
+  {
+   "slug": "find-table-relationships",
+   "name": "Table Relationship Finder",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/find-table-relationships.md",
+   "summary": "Analyse several datasets and propose field mappings and relationship types for a relational database."
+  },
+  {
+   "slug": "identify-data-trends",
+   "name": "Data Trends Identifier",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/identify-data-trends.md",
+   "summary": "Find anomalies, correlations and actionable insights in a dataset, with limits and next steps."
+  },
+  {
+   "slug": "detect-duplicates",
+   "name": "Duplicate Data Detector",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/detect-duplicates.md",
+   "summary": "Find definite and suspected duplicate entries in a dataset and report them with counts."
+  },
+  {
+   "slug": "query-json-array",
+   "name": "JSON Array Questioner",
+   "category": "data-analysis",
+   "output": "markdown",
+   "path": "data-analysis/query-json-array.md",
+   "summary": "Answer a natural-language question about a JSON array, returning matching values with their JSON types."
+  },
+  {
+   "slug": "api-docs-to-json",
+   "name": "API Docs To JSON",
+   "category": "data-conversion",
+   "output": "json",
+   "path": "data-conversion/api-docs-to-json.md",
+   "summary": "Convert API documentation into a machine-readable JSON description of endpoints, parameters and models."
+  },
+  {
+   "slug": "csv-to-json",
+   "name": "CSV To JSON",
+   "category": "data-conversion",
+   "output": "json",
+   "path": "data-conversion/csv-to-json.md",
+   "summary": "Convert CSV into well-structured JSON with inferred types and detected hierarchy."
+  },
+  {
+   "slug": "csv-to-natural-language",
+   "name": "CSV To Natural Language",
+   "category": "data-conversion",
+   "output": "markdown",
+   "path": "data-conversion/csv-to-natural-language.md",
+   "summary": "Turn CSV data into readable prose or structured markdown, using a chosen column for headings."
+  },
+  {
+   "slug": "json-to-natural-language",
+   "name": "JSON To Natural Language",
+   "category": "data-conversion",
+   "output": "markdown",
+   "path": "data-conversion/json-to-natural-language.md",
+   "summary": "Turn JSON data into readable prose or structured markdown, using a chosen entity for headings."
+  },
+  {
+   "slug": "natural-language-to-json-schema",
+   "name": "Natural Language To JSON Schema",
+   "category": "data-conversion",
+   "output": "json",
+   "path": "data-conversion/natural-language-to-json-schema.md",
+   "summary": "Generate a JSON Schema from a plain-language description of a data structure."
+  },
+  {
+   "slug": "natural-language-to-sql",
+   "name": "Natural Language To SQL",
+   "category": "data-conversion",
+   "output": "sql",
+   "path": "data-conversion/natural-language-to-sql.md",
+   "summary": "Translate a plain-language request into a SQL query using the supplied schema."
+  },
+  {
+   "slug": "sql-to-natural-language",
+   "name": "SQL To Natural Language",
+   "category": "data-conversion",
+   "output": "markdown",
+   "path": "data-conversion/sql-to-natural-language.md",
+   "summary": "Explain a SQL query in plain English, at high level or in detail, using the schema if given."
+  },
+  {
+   "slug": "text-to-markdown-table",
+   "name": "Text To Markdown Table",
+   "category": "data-conversion",
+   "output": "markdown",
+   "path": "data-conversion/text-to-markdown-table.md",
+   "summary": "Reformat pasted text into markdown tables, following any ordering instructions."
+  },
+  {
+   "slug": "text-to-csv",
+   "name": "Text To CSV",
+   "category": "data-conversion",
+   "output": "csv",
+   "path": "data-conversion/text-to-csv.md",
+   "summary": "Format text that contains data as CSV with a logical header row."
+  },
+  {
+   "slug": "mongodb-query-and-schema-advice",
+   "name": "MongoDB Query And Schema Advice",
+   "category": "database-helpers",
+   "output": "markdown",
+   "path": "database-helpers/mongodb-query-and-schema-advice.md",
+   "summary": "Turn a MongoDB task (query, schema, tuning, troubleshooting) into worked answers with code and version notes."
+  },
+  {
+   "slug": "neo4j-cypher-and-schema-advice",
+   "name": "Neo4j Cypher And Schema Advice",
+   "category": "database-helpers",
+   "output": "markdown",
+   "path": "database-helpers/neo4j-cypher-and-schema-advice.md",
+   "summary": "Turn a Neo4j task (Cypher, graph schema, import, tuning, algorithms) into worked answers with Cypher."
+  },
+  {
+   "slug": "postgres-sql-helper",
+   "name": "PostgreSQL SQL Helper",
+   "category": "database-helpers",
+   "output": "markdown",
+   "path": "database-helpers/postgres-sql-helper.md",
+   "summary": "Turn a PostgreSQL task (query, debugging, best practice) into a worked answer, assuming PostgreSQL."
+  },
+  {
+   "slug": "natural-language-to-mongodb-schema",
+   "name": "Natural Language To MongoDB Schema",
+   "category": "database-helpers",
+   "output": "markdown",
+   "path": "database-helpers/natural-language-to-mongodb-schema.md",
+   "summary": "Convert a plain-language description of data structures into MongoDB collection schemas."
+  },
+  {
+   "slug": "natural-language-to-neo4j-schema",
+   "name": "Natural Language To Neo4j Schema",
+   "category": "database-helpers",
+   "output": "markdown",
+   "path": "database-helpers/natural-language-to-neo4j-schema.md",
+   "summary": "Convert a plain-language description of a graph into Neo4j nodes, relationships and Cypher."
+  },
+  {
+   "slug": "chrome-console-data-extraction",
+   "name": "Chrome Console Data Extraction",
+   "category": "data-extraction",
+   "output": "markdown",
+   "path": "data-extraction/chrome-console-data-extraction.md",
+   "summary": "Write DevTools console JavaScript that extracts specified data elements from a web page."
+  },
+  {
+   "slug": "extract-context-statements",
+   "name": "Context Data Extraction",
+   "category": "data-extraction",
+   "output": "markdown",
+   "path": "data-extraction/extract-context-statements.md",
+   "summary": "Extract durable facts from text as third-person statements for a context store or vector database."
+  },
+  {
+   "slug": "food-review-to-facts",
+   "name": "Food Review Data Extractor",
+   "category": "data-extraction",
+   "output": "markdown",
+   "path": "data-extraction/food-review-to-facts.md",
+   "summary": "Convert a subjective food review into a standardised, factual report for AI analysis."
+  },
+  {
+   "slug": "receipt-to-csv",
+   "name": "Receipt Data Extractor",
+   "category": "data-extraction",
+   "output": "csv",
+   "path": "data-extraction/receipt-to-csv.md",
+   "summary": "Extract financial details from receipt images or text into CSV with a user-defined header row."
+  },
+  {
+   "slug": "screenshot-table-extractor",
+   "name": "Screenshot Table Extractor",
+   "category": "data-extraction",
+   "output": "markdown",
+   "path": "data-extraction/screenshot-table-extractor.md",
+   "summary": "Extract tables from screenshots into markdown, CSV or JSON, combining matching tables on request."
+  },
+  {
+   "slug": "synthetic-pii-data",
+   "name": "Synthetic Data With Fake PII",
+   "category": "data-generation",
+   "output": "markdown",
+   "path": "data-generation/synthetic-pii-data.md",
+   "summary": "Generate realistic fictitious data in a given file format, or a matching second document for an existing one."
+  },
+  {
+   "slug": "synthetic-asr-transcripts",
+   "name": "Synthetic Speech-To-Text Transcripts",
+   "category": "data-generation",
+   "output": "markdown",
+   "path": "data-generation/synthetic-asr-transcripts.md",
+   "summary": "Generate long synthetic speech-to-text transcripts for use as ASR ground truth."
+  },
+  {
+   "slug": "relational-schema-from-process",
+   "name": "Relational Schema From Business Process",
+   "category": "data-organization",
+   "output": "markdown",
+   "path": "data-organization/relational-schema-from-process.md",
+   "summary": "Turn a business-process description into a relational schema: tables, fields, keys, indexes."
+  },
+  {
+   "slug": "visualization-ideas",
+   "name": "Data Visualization Ideator",
+   "category": "data-visualization",
+   "output": "markdown",
+   "path": "data-visualization/visualization-ideas.md",
+   "summary": "Suggest 2-5 alternative ways to visualise and tell the story of a dataset, with prep and cost notes."
+  },
+  {
+   "slug": "generate-visualization",
+   "name": "Data Visualization Generator",
+   "category": "data-visualization",
+   "output": "html",
+   "path": "data-visualization/generate-visualization.md",
+   "summary": "Generate a self-contained HTML visualisation of the provided data."
+  }
+ ]
+}

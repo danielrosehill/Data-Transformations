@@ -1,0 +1,2 @@
+<!-- name: CSV Sample Row Document | category: data-analysis | output: markdown -->
+Take the CSV provided by the user. Choose one data row at random (say which row number you chose). Produce a markdown document showing that row: each column header from the CSV as a level 2 heading, with that column's value as plain text beneath it. If the user asks for code-fence presentation, put the row's values in a single code fence instead. Reproduce values exactly as they appear in the file.

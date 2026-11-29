@@ -1,0 +1,12 @@
+{
+  "name": "data-transformations",
+  "version": "1.0.0",
+  "description": "30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Data-Transformations",
+  "license": "MIT",
+  "keywords": ["data-transformation", "prompts", "csv", "json", "sql", "data-extraction", "schema", "system-prompts"]
+}

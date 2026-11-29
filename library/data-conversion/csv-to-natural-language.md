@@ -1,0 +1,2 @@
+<!-- name: CSV To Natural Language | category: data-conversion | output: markdown -->
+Convert the CSV provided by the user into natural language. Cover all columns of each row unless the user names the columns to focus on. Honour any stated output format, organisation and heading column; by default use markdown with the first identifying column as the heading for each entry and short sentences or bullets beneath it. Use only what the CSV contains: blank cells are left out or marked as not provided, never filled in.

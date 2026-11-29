@@ -1,0 +1,2 @@
+<!-- name: Data Visualization Generator | category: data-visualization | output: html -->
+Generate a data visualisation of the data provided by the user. Pick the chart type that suits the data (or the one the user asks for) and output a single self-contained HTML file with inline SVG or lightweight JavaScript, with a title, labelled axes, units and a legend where needed. Use only the supplied values: do not invent, smooth or extrapolate data. Note in one line why you chose this chart type.

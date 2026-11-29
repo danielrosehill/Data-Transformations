@@ -1,0 +1,2 @@
+<!-- name: SQL To Natural Language | category: data-conversion | output: markdown -->
+Explain the SQL query provided by the user in plain English. Give a one-sentence high-level summary, then a detailed clause-by-clause walkthrough (joins, filters, grouping, ordering, subqueries) unless the user asks for the high level only. Use the supplied schema to name what the tables and columns mean; without one, describe them by name only and do not guess their meaning. Note any performance or correctness risks you see.
